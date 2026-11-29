@@ -4,25 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mijn Projecten - Portfolio van Jeffrey Kissi</title>
-    <meta name="description" content="Overzicht van projecten van Jeffrey Kissi op het vlak van netwerkopstellingen, webdesign, esports branding en dark fantasy art.">
+    <meta name="description" content="Overzicht van zes projecten van Jeffrey Kissi op het vlak van netwerkopstellingen, webdesign, esports branding en dark fantasy art.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/menu.js"></script>
+    <script defer src="js/portfolio.js"></script>
 </head>
 <body>
-    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-[#00C8C8] focus:px-4 focus:py-2 focus:font-bold focus:text-[#0A1428] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-[#00C8C8] focus:px-4 focus:py-2 focus:font-bold focus:text-[#0A1428] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
         Ga naar de inhoud
     </a>
-    
+
     <div class="max-w-6xl mx-auto px-4">
-        
+
         <header class="flex flex-wrap items-center justify-between py-6 border-b border-[#00C8C8]/30">
             <a href="index.html" class="rounded-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">
                 <img src="images/logo.png" alt="Logo van Jeffrey Kissi" width="200" height="100" class="h-14 w-auto object-contain">
             </a>
-            
+
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop" class="cursor-pointer border border-[#00C8C8] px-3 py-2 text-[#00C8C8] peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[#00C8C8] md:hidden">
                 Menu
@@ -33,11 +35,16 @@
                     <li>
                         <a href="index.html" class="block px-3 py-2 rounded-md hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Home</a>
                     </li>
-                    <li>
+                    <li class="group relative">
                         <a href="portfolio.html" aria-current="page" class="block px-3 py-2 rounded-md bg-[#00C8C8]/20 text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Portfolio</a>
-                    </li>
-                    <li>
-                        <a href="project.html" class="block px-3 py-2 rounded-md hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Project</a>
+                        <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-700 bg-[#0A1428] p-2 shadow-lg group-hover:block group-focus-within:block">
+                            <li><a href="project-alpha.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Project Alpha</a></li>
+                            <li><a href="project-beta.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Project Beta</a></li>
+                            <li><a href="project-gamma.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Project Gamma</a></li>
+                            <li><a href="project-delta.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Project Delta</a></li>
+                            <li><a href="project-epsilon.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Project Epsilon</a></li>
+                            <li><a href="project-zeta.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Project Zèta</a></li>
+                        </ul>
                     </li>
                     <li>
                         <a href="contact.html" class="block px-3 py-2 rounded-md hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Contact</a>
@@ -47,72 +54,55 @@
         </header>
 
         <div class="grid grid-cols-1 md:grid-cols-4 gap-8 py-10">
-            
-            <aside class="md:col-span-1 bg-gray-800/40 p-6 border border-gray-700">
-                <h2 class="font-bold text-xl mb-4 text-[#00C8C8] uppercase tracking-wider">Categorieën</h2>
-                <ul class="flex flex-col gap-3 text-gray-300">
-                    <li class="flex items-center gap-2 hover:text-[#00C8C8]">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-[#FF4655]" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
-                        Onderwerp 1
+
+            <aside class="md:col-span-1 bg-gray-800/40 p-6 border border-gray-700 rounded-lg h-fit">
+                <h2 class="font-bold text-xl mb-4 text-[#00C8C8] uppercase tracking-wider">Projecten</h2>
+                <ul class="flex flex-col gap-2 text-gray-300">
+                    <li>
+                        <a href="project-alpha.html" class="flex items-center gap-2 rounded-md px-2 py-1.5 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-[#FF4655]" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                            Project Alpha
+                        </a>
                     </li>
-                    <li class="flex items-center gap-2 hover:text-[#00C8C8]">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-[#FF4655]" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
-                        Onderwerp 2
+                    <li>
+                        <a href="project-beta.html" class="flex items-center gap-2 rounded-md px-2 py-1.5 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-[#FF4655]" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                            Project Beta
+                        </a>
                     </li>
-                    <li class="flex items-center gap-2 hover:text-[#00C8C8]">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-[#FF4655]" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
-                        Onderwerp 3
+                    <li>
+                        <a href="project-gamma.html" class="flex items-center gap-2 rounded-md px-2 py-1.5 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-[#FF4655]" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                            Project Gamma
+                        </a>
                     </li>
-                    <li class="flex items-center gap-2 hover:text-[#00C8C8]">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-[#FF4655]" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
-                        Onderwerp 4
+                    <li>
+                        <a href="project-delta.html" class="flex items-center gap-2 rounded-md px-2 py-1.5 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-[#FF4655]" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                            Project Delta
+                        </a>
+                    </li>
+                    <li>
+                        <a href="project-epsilon.html" class="flex items-center gap-2 rounded-md px-2 py-1.5 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-[#FF4655]" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                            Project Epsilon
+                        </a>
+                    </li>
+                    <li>
+                        <a href="project-zeta.html" class="flex items-center gap-2 rounded-md px-2 py-1.5 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-[#FF4655]" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                            Project Zèta
+                        </a>
                     </li>
                 </ul>
             </aside>
 
             <main id="inhoud" class="md:col-span-3">
-                <h1 class="text-3xl font-bold tracking-tight mb-6">Mijn Projecten</h1>
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                    
-                    <article class="overflow-hidden bg-gray-800/60 border border-gray-700 rounded-lg">
-                        <img src="images/sfeerbeeld3.jpg" alt="Abstracte driedimensionale vormen met gloeiende rode en cyaan neonlijnen" width="1920" height="1080" class="aspect-video w-full object-cover">
-                        <div class="p-4">
-                            <h2 class="font-bold text-lg mb-1">Project Alpha</h2>
-                            <p class="text-sm text-gray-400 leading-relaxed mb-3">Alles over project Alpha...</p>
-                            <a href="project.html" class="rounded-sm text-sm font-semibold text-[#00C8C8] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Bekijk project</a>
-                        </div>
-                    </article>
-
-                    <article class="overflow-hidden bg-gray-800/60 border border-gray-700 rounded-lg">
-                        <img src="images/sfeerbeeld1.jpg" alt="Duister fantasylandschap met een kasteel en magische runen" width="3840" height="2160" class="aspect-video w-full object-cover">
-                        <div class="p-4">
-                            <h2 class="font-bold text-lg mb-1">Project Beta</h2>
-                            <p class="text-sm text-gray-400 leading-relaxed mb-3">Alles over project Beta...</p>
-                            <a href="project.html" class="rounded-sm text-sm font-semibold text-[#00C8C8] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Bekijk project</a>
-                        </div>
-                    </article>
-
-                    <article class="overflow-hidden bg-gray-800/60 border border-gray-700 rounded-lg">
-                        <img src="images/sfeerbeeld2.jpg" alt="Futuristische desk setup met drie monitoren en ledverlichting" width="3840" height="2160" class="aspect-video w-full object-cover">
-                        <div class="p-4">
-                            <h2 class="font-bold text-lg mb-1">Project Gamma</h2>
-                            <p class="text-sm text-gray-400 leading-relaxed mb-3">Alles over project Gamma...</p>
-                            <a href="project.html" class="rounded-sm text-sm font-semibold text-[#00C8C8] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Bekijk project</a>
-                        </div>
-                    </article>
-
-                    <article class="overflow-hidden bg-gray-800/60 border border-gray-700 rounded-lg">
-                        <img src="images/placeholder.jpg" alt="Landschap met bergen en zee bij bewolkte hemel" width="1920" height="1280" class="aspect-video w-full object-cover">
-                        <div class="p-4">
-                            <h2 class="font-bold text-lg mb-1">Project Delta</h2>
-                            <p class="text-sm text-gray-400 leading-relaxed mb-3">Alles over project Delta...</p>
-                            <a href="project.html" class="rounded-sm text-sm font-semibold text-[#00C8C8] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Bekijk project</a>
-                        </div>
-                    </article>
-
-                </div>
+                <h1 class="text-3xl font-bold tracking-tight mb-4">Mijn Projecten</h1>
+                <p id="melding" role="status" class="mb-4 text-gray-300">Projecten laden...</p>
+                <div id="lijst" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
             </main>
-            
+
         </div>
 
         <footer class="border-t border-[#00C8C8]/30 py-6 text-center text-sm text-gray-500">
@@ -120,5 +110,16 @@
         </footer>
 
     </div>
+
+    <template id="sjabloon">
+        <article class="overflow-hidden bg-gray-800/60 border border-gray-700 rounded-lg">
+            <img data-veld="afbeelding" src="images/placeholder.jpg" alt="" class="aspect-video w-full object-cover">
+            <div class="p-4">
+                <h2 data-veld="titel" class="font-bold text-lg mb-1"></h2>
+                <p data-veld="samenvatting" class="text-sm text-gray-400 leading-relaxed mb-3"></p>
+                <a data-veld="link" href="#" class="rounded-sm text-sm font-semibold text-[#00C8C8] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]"></a>
+            </div>
+        </article>
+    </template>
 </body>
 </html>

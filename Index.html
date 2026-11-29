@@ -10,19 +10,21 @@
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/menu.js"></script>
+    <script defer src="js/github-repos.js"></script>
 </head>
 <body>
-    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-[#00C8C8] focus:px-4 focus:py-2 focus:font-bold focus:text-[#0A1428] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-[#00C8C8] focus:px-4 focus:py-2 focus:font-bold focus:text-[#0A1428] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
         Ga naar de inhoud
     </a>
-    
+
     <div class="max-w-6xl mx-auto px-4">
 
         <header class="flex flex-wrap items-center justify-between py-6 border-b border-[#00C8C8]/30">
             <a href="index.html" class="rounded-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">
                 <img src="images/logo.png" alt="Logo van Jeffrey Kissi" width="200" height="100" class="h-14 w-auto object-contain">
             </a>
-            
+
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop" class="cursor-pointer border border-[#00C8C8] px-3 py-2 text-[#00C8C8] peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[#00C8C8] md:hidden">
                 Menu
@@ -33,11 +35,16 @@
                     <li>
                         <a href="index.html" aria-current="page" class="block px-3 py-2 rounded-md bg-[#00C8C8]/20 text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Home</a>
                     </li>
-                    <li>
+                    <li class="group relative">
                         <a href="portfolio.html" class="block px-3 py-2 rounded-md hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Portfolio</a>
-                    </li>
-                    <li>
-                        <a href="project.html" class="block px-3 py-2 rounded-md hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Project</a>
+                        <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-700 bg-[#0A1428] p-2 shadow-lg group-hover:block group-focus-within:block">
+                            <li><a href="project-alpha.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Project Alpha</a></li>
+                            <li><a href="project-beta.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Project Beta</a></li>
+                            <li><a href="project-gamma.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Project Gamma</a></li>
+                            <li><a href="project-delta.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Project Delta</a></li>
+                            <li><a href="project-epsilon.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Project Epsilon</a></li>
+                            <li><a href="project-zeta.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Project Zèta</a></li>
+                        </ul>
                     </li>
                     <li>
                         <a href="contact.html" class="block px-3 py-2 rounded-md hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Contact</a>
@@ -47,10 +54,10 @@
         </header>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8 py-10">
-            
+
             <main id="inhoud" class="md:col-span-2 bg-gray-800/40 p-8 border-l-4 border-[#00C8C8]">
                 <div class="bg-[url(../images/sfeerbeeld3.jpg)] bg-cover bg-center bg-gray-700 bg-blend-multiply px-6 py-16 mb-6 text-center border border-[#00C8C8]/30 rounded-lg">
-                    <h1 class="text-4xl font-bold tracking-tight text-white">Jeffrey Kissi</h1>
+                    <h1 class="text-4xl font-bold tracking-tight text-white">Jeffrey Owusu Kissi</h1>
                 </div>
 
                 <p class="text-gray-300 leading-relaxed mb-4">
@@ -64,9 +71,16 @@
                     Bekijk Portfolio
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </a>
+
+                <section class="mt-10 border-t border-gray-700 pt-8">
+                    <h2 class="text-2xl font-bold text-[#00C8C8]">Recente code op GitHub</h2>
+                    <p id="repo-melding" role="status" class="mt-3 text-sm text-gray-400">GitHub-projecten laden...</p>
+                    <ul id="repo-lijst" class="mt-4 grid gap-4 sm:grid-cols-2"></ul>
+                    <p class="mt-4 text-xs text-gray-500">Bron: GitHub publieke API</p>
+                </section>
             </main>
 
-            <aside class="bg-gray-800/40 p-8 border border-gray-700">
+            <aside class="bg-gray-800/40 p-8 border border-gray-700 h-fit">
                 <div class="flex items-center gap-4 mb-6">
                     <img src="images/prof-foto.jpeg" alt="Portretfoto van Jeffrey Kissi" width="800" height="1066" class="size-16 rounded-full object-cover border border-[#00C8C8]">
                     <div>
@@ -92,7 +106,7 @@
                     </a>
                 </div>
             </aside>
-            
+
         </div>
 
         <footer class="border-t border-[#00C8C8]/30 py-6 text-center text-sm text-gray-500">
@@ -100,5 +114,15 @@
         </footer>
 
     </div>
+
+    <template id="repo-sjabloon">
+        <li class="rounded-lg border border-gray-700 bg-[#0A1428] p-4">
+            <h3 class="font-bold">
+                <a data-veld="naam" href="#" class="text-[#00C8C8] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]"></a>
+            </h3>
+            <p data-veld="beschrijving" class="mt-1 text-sm text-gray-400"></p>
+            <p class="mt-2 text-xs text-gray-500">Taal: <span data-veld="taal" class="text-gray-300"></span></p>
+        </li>
+    </template>
 </body>
 </html>

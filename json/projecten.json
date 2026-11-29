@@ -1,0 +1,44 @@
+[
+    {
+        "titel": "Project Alpha",
+        "samenvatting": "Alles over Project Alpha en het donkere dashboard-ontwerp met scherpe neonlijnen.",
+        "afbeelding": "images/sfeerbeeld1.jpg",
+        "alt": "Duister berglandschap bij nacht waarin een krijger langs gloeiende blauwe runen richting een groot kasteel met rode fakkels loopt.",
+        "link": "project-alpha.html"
+    },
+    {
+        "titel": "Project Beta",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "images/sfeerbeeld2.jpg",
+        "alt": "Streaming setup met rode en cyaan neonlijnen",
+        "link": "project-beta.html"
+    },
+    {
+        "titel": "Project Gamma",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "images/grayfiller.png",
+        "alt": "Tijdelijk grijs vlak voor Project Gamma",
+        "link": "project-gamma.html"
+    },
+    {
+        "titel": "Project Delta",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "images/grayfiller.png",
+        "alt": "Tijdelijk grijs vlak voor Project Delta",
+        "link": "project-delta.html"
+    },
+    {
+        "titel": "Project Epsilon",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "images/grayfiller.png",
+        "alt": "Tijdelijk grijs vlak voor Project Epsilon",
+        "link": "project-epsilon.html"
+    },
+    {
+        "titel": "Project Zèta",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "images/grayfiller.png",
+        "alt": "Tijdelijk grijs vlak voor Project Zèta",
+        "link": "project-zeta.html"
+    }
+]
