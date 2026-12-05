@@ -1,10 +1,10 @@
 [
     {
-        "titel": "Project Alpha",
-        "samenvatting": "Alles over Project Alpha en het donkere dashboard-ontwerp met scherpe neonlijnen.",
+        "titel": "Webwiz",
+        "samenvatting": "Alles over Webwiz. Gestructureed bekabelen, aankooplijst maken, een racklayout en patchplan maken.",
         "afbeelding": "images/sfeerbeeld1.jpg",
-        "alt": "Duister berglandschap bij nacht waarin een krijger langs gloeiende blauwe runen richting een groot kasteel met rode fakkels loopt.",
-        "link": "project-alpha.html"
+        "alt": "Gestructureerde bekabeling van een plattegrond van een bedrijf",
+        "link": "webwiz.html"
     },
     {
         "titel": "Project Beta",
