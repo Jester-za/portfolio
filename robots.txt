@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jefffrey-kissi.netlify.app/sitemap.xml

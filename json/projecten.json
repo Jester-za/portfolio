@@ -1,17 +1,17 @@
 [
     {
         "titel": "Webwiz",
-        "samenvatting": "Alles over Webwiz. Gestructureed bekabelen, aankooplijst maken, een racklayout en patchplan maken.",
+        "samenvatting": "Gestructureerd bekabelen",
         "afbeelding": "images/bekabelingsplan.webp",
         "alt": "Gestructureerde bekabeling van een plattegrond van een bedrijf",
         "link": "webwiz.html"
     },
     {
-        "titel": "Project Beta",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "images/sfeerbeeld2.jpg",
-        "alt": "Streaming setup met rode en cyaan neonlijnen",
-        "link": "project-beta.html"
+        "titel": "NetBuild 3D",
+        "samenvatting": "Interactieve 3D-applicatie om netwerktopologieën, componenten en bekabeling visueel op te bouwen in de browser.",
+        "afbeelding": "images/doelapp.png",
+        "alt": "Het doel van NetBuild 3D",
+        "link": "netbuild.html"
     },
     {
         "titel": "Project Gamma",
