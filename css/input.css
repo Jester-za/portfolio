@@ -1,1 +1,8 @@
 @import "tailwindcss";
+
+@theme {
+  --color-cyaan: #00C8C8;
+  --color-rood: #FF4655;
+  --color-donker: #0A1428;
+  --color-dia-grijs: #313840;
+}

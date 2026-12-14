@@ -12,8 +12,8 @@
     <link rel="stylesheet" href="css/style.css">
     <script defer src="js/menu.js"></script>
     <link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
     <script defer src="js/script.js"></script>
     <link rel="canonical" href="https://jefffrey-kissi.netlify.app/webwiz.html">
@@ -27,57 +27,58 @@
     <meta property="og:image:alt" content="Jeffrey Kissi, student systeem- en netwerkbeheer, met de tekst portfolio">
     <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">
-	{
-	    "@context": "https://schema.org",
-	    "@type": "CreativeWork",
-	    "name": "WebWiz",
-	    "description": "WebWiz is mijn eerste webserver: Een eenvoudig kantoornetwerk",
-	    "url": "https://jefffrey-kissi.netlify.app/webwiz.html",
-	    "image": "https://jefffrey-kissi.netlify.app/images/bekabelingsplan.webp",
-	    "inLanguage": "nl-BE",
-	    "author": {
-		    "@type": "Person",
-		    "name": "Jeffrey Kissi",
-		    "url": "https://jefffrey-kissi.netlify.app/"
-	    }
+    {
+        "@context": "https://schema.org",
+        "@type": "CreativeWork",
+        "name": "WebWiz",
+        "description": "Volledige netwerk- en bekabelingsinfrastructuur voor een kantoorgebouw met werkplekken, een vergaderruimte en een receptie.",
+        "url": "https://jefffrey-kissi.netlify.app/webwiz.html",
+        "image": "https://jefffrey-kissi.netlify.app/images/bekabelingsplan.webp",
+        "dateCreated": "2026-11-08",
+        "inLanguage": "nl-BE",
+        "author": {
+            "@type": "Person",
+            "name": "Jeffrey Kissi",
+            "url": "https://jefffrey-kissi.netlify.app/"
+        }
     }
     </script>
 </head>
 <body>
-    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-[#00C8C8] focus:px-4 focus:py-2 focus:font-bold focus:text-[#0A1428] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-cyaan focus:px-4 focus:py-2 focus:font-bold focus:text-donker focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
         Ga naar de inhoud
     </a>
 
     <div class="max-w-6xl mx-auto px-4">
 
-        <header class="flex flex-wrap items-center justify-between py-6 border-b border-[#00C8C8]/30">
-            <a href="index.html" class="rounded-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">
+        <header class="flex flex-wrap items-center justify-between py-6 border-b border-cyaan/30">
+            <a href="index.html" class="rounded-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyaan">
                 <img src="images/logo.png" alt="Logo van Jeffrey Kissi" width="200" height="100" class="h-14 w-auto object-contain">
             </a>
 
             <input type="checkbox" id="menu-knop" class="peer sr-only">
-            <label for="menu-knop" class="cursor-pointer border border-[#00C8C8] px-3 py-2 text-[#00C8C8] peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[#00C8C8] md:hidden">
+            <label for="menu-knop" class="cursor-pointer border border-cyaan px-3 py-2 text-cyaan peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-cyaan md:hidden">
                 Menu
             </label>
 
             <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto mt-4 md:mt-0">
                 <ul class="flex flex-col md:flex-row md:gap-2 font-semibold">
                     <li>
-                        <a href="index.html" class="block px-3 py-2 rounded-md hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Home</a>
+                        <a href="index.html" class="block px-3 py-2 rounded-md hover:bg-gray-800 hover:text-cyaan focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyaan">Home</a>
                     </li>
                     <li class="group relative">
-                        <a href="portfolio.html" class="block px-3 py-2 rounded-md hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Portfolio</a>
-                        <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-700 bg-[#0A1428] p-2 shadow-lg group-hover:block group-focus-within:block">
-                            <li><a href="webwiz.html" aria-current="page" class="block rounded px-3 py-2 text-sm bg-[#00C8C8]/20 text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Webwiz</a></li>
-                            <li><a href="netbuild.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">NetBuild 3D</a></li>
-                            <li><a href="project-gamma.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Project Gamma</a></li>
-                            <li><a href="project-delta.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Project Delta</a></li>
-                            <li><a href="project-epsilon.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Project Epsilon</a></li>
-                            <li><a href="project-zeta.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Project Zèta</a></li>
+                        <a href="portfolio.html" class="block px-3 py-2 rounded-md hover:bg-gray-800 hover:text-cyaan focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyaan">Portfolio</a>
+                        <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-700 bg-donker p-2 shadow-lg group-hover:block group-focus-within:block">
+                            <li><a href="webwiz.html" aria-current="page" class="block rounded px-3 py-2 text-sm bg-cyaan/20 text-cyaan focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyaan">Webwiz</a></li>
+                            <li><a href="netbuild.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-cyaan focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyaan">NetBuild 3D</a></li>
+                            <li><a href="project-gamma.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-cyaan focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyaan">Project Gamma</a></li>
+                            <li><a href="project-delta.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-cyaan focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyaan">Project Delta</a></li>
+                            <li><a href="project-epsilon.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-cyaan focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyaan">Project Epsilon</a></li>
+                            <li><a href="project-zeta.html" class="block rounded px-3 py-2 text-sm text-gray-200 hover:bg-gray-800 hover:text-cyaan focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyaan">Project Zèta</a></li>
                         </ul>
                     </li>
                     <li>
-                        <a href="contact.html" class="block px-3 py-2 rounded-md hover:bg-gray-800 hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Contact</a>
+                        <a href="contact.html" class="block px-3 py-2 rounded-md hover:bg-gray-800 hover:text-cyaan focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyaan">Contact</a>
                     </li>
                 </ul>
             </nav>
@@ -88,70 +89,70 @@
             <main id="inhoud" class="md:col-span-2">
                 
                 <section aria-labelledby="slideshow-titel" class="my-8">
-    <h2 id="slideshow-titel" class="text-2xl font-bold text-[#00C8C8]">WebWiz in beeld</h2>
+                    <h2 id="slideshow-titel" class="text-2xl font-bold text-cyaan">WebWiz in beeld</h2>
 
-    <div tabindex="0" role="region" aria-label="Schema's en opstelling van het WebWiz-netwerk"
-        class="mt-4 flex snap-x snap-mandatory overflow-x-auto scroll-smooth rounded-lg border border-gray-700 bg-gray-800/40 motion-reduce:scroll-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">
+                    <div tabindex="0" role="region" aria-label="Schema's en opstelling van het WebWiz-netwerk"
+                        class="mt-4 flex snap-x snap-mandatory overflow-x-auto scroll-smooth rounded-lg border border-gray-700 bg-gray-800/40 motion-reduce:scroll-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyaan">
 
-        <figure id="dia-1" class="w-full shrink-0 snap-center">
-            <img src="images/rack-layout.webp"
-                alt="Tabel met de indeling van een 42U-serverrack van positie U42 met een PDU tot en met U36 met drie 24-poorts patchpanelen"
-                width="1440" height="1026" fetchpriority="high"
-                class="aspect-video w-full bg-white object-contain">
-            <figcaption class="p-3 text-sm text-gray-300">
-                Dia 1: Rack-indeling
-            </figcaption>
-        </figure>
+                        <figure id="dia-1" class="w-full shrink-0 snap-center">
+                            <img src="images/rack-layout.webp"
+                                alt="Tabel met de indeling van een 42U-serverrack van positie U42 met een PDU tot en met U36 met drie 24-poorts patchpanelen"
+                                width="1440" height="1026" fetchpriority="high"
+                                class="aspect-video w-full bg-white object-contain">
+                            <figcaption class="p-3 text-sm text-gray-300">
+                                Dia 1: Rack-indeling
+                            </figcaption>
+                        </figure>
 
-        <figure id="dia-2" class="w-full shrink-0 snap-center">
-            <img src="images/rack.webp"
-                alt="Fysieke weergave van een serverrack met drie switches, patchpanelen, groene patchkabels, oranje uplinks en twee servers onderaan"
-                width="1440" height="924" loading="lazy"
-                class="aspect-video w-full bg-[#313840] object-contain">
-            <figcaption class="p-3 text-sm text-gray-300">
-                Dia 2: Bekabeling in het serverrack.
-            </figcaption>
-        </figure>
+                        <figure id="dia-2" class="w-full shrink-0 snap-center">
+                            <img src="images/rack.webp"
+                                alt="Fysieke weergave van een serverrack met drie switches, patchpanelen, groene patchkabels, oranje uplinks en twee servers onderaan"
+                                width="1440" height="924" loading="lazy"
+                                class="aspect-video w-full bg-dia-grijs object-contain">
+                            <figcaption class="p-3 text-sm text-gray-300">
+                                Dia 2: Bekabeling in het serverrack.
+                            </figcaption>
+                        </figure>
 
-        <figure id="dia-3" class="w-full shrink-0 snap-center">
-            <img src="images/bekabelingsplan.webp"
-                alt="Grondplan van een kantoorgebouw met werkplekken, een vergaderruimte, een receptie en kabelroutes die samenkomen bij het centrale serverrack"
-                width="1440" height="867" loading="lazy"
-                class="aspect-video w-full bg-white object-contain">
-            <figcaption class="p-3 text-sm text-gray-300">
-                Dia 3: Het volledige bekabelingsplan.
-            </figcaption>
-        </figure>
+                        <figure id="dia-3" class="w-full shrink-0 snap-center">
+                            <img src="images/bekabelingsplan.webp"
+                                alt="Grondplan van een kantoorgebouw met werkplekken, een vergaderruimte, een receptie en kabelroutes die samenkomen bij het centrale serverrack"
+                                width="1440" height="867" loading="lazy"
+                                class="aspect-video w-full bg-white object-contain">
+                            <figcaption class="p-3 text-sm text-gray-300">
+                                Dia 3: Het volledige bekabelingsplan.
+                            </figcaption>
+                        </figure>
 
-    </div>
+                    </div>
 
-    <nav aria-label="Kies een afbeelding" class="mt-3 flex justify-center gap-2">
-        <a href="#dia-1" class="flex size-10 items-center justify-center rounded-full border border-gray-700 bg-gray-800 font-semibold text-gray-200 hover:border-[#00C8C8] hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">
-            <span class="sr-only">Dia </span>1
-        </a>
-        <a href="#dia-2" class="flex size-10 items-center justify-center rounded-full border border-gray-700 bg-gray-800 font-semibold text-gray-200 hover:border-[#00C8C8] hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">
-            <span class="sr-only">Dia </span>2
-        </a>
-        <a href="#dia-3" class="flex size-10 items-center justify-center rounded-full border border-gray-700 bg-gray-800 font-semibold text-gray-200 hover:border-[#00C8C8] hover:text-[#00C8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">
-            <span class="sr-only">Dia </span>3
-        </a>
-    </nav>
-</section>
+                    <nav aria-label="Kies een afbeelding" class="mt-3 flex justify-center gap-2">
+                        <a href="#dia-1" class="flex size-10 items-center justify-center rounded-full border border-gray-700 bg-gray-800 font-semibold text-gray-200 hover:border-cyaan hover:text-cyaan focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyaan">
+                            <span class="sr-only">Dia </span>1
+                        </a>
+                        <a href="#dia-2" class="flex size-10 items-center justify-center rounded-full border border-gray-700 bg-gray-800 font-semibold text-gray-200 hover:border-cyaan hover:text-cyaan focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyaan">
+                            <span class="sr-only">Dia </span>2
+                        </a>
+                        <a href="#dia-3" class="flex size-10 items-center justify-center rounded-full border border-gray-700 bg-gray-800 font-semibold text-gray-200 hover:border-cyaan hover:text-cyaan focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyaan">
+                            <span class="sr-only">Dia </span>3
+                        </a>
+                    </nav>
+                </section>
 
                 <h1 class="text-4xl font-bold tracking-tight mb-4">Webwiz</h1>
-                <hr class="border-[#FF4655]/50 w-24 mb-6">
+                <hr class="border-rood/50 w-24 mb-6">
 
                 <p class="text-gray-300 leading-relaxed mb-4">
                     Voor het project WebWiz ontwierp ik een volledige netwerk- en bekabelingsinfrastructuur voor een kantoorgebouw met werkplekken, een vergaderruimte en een receptie. Ik tekende de kabelroutes op het grondplan uit, stelde een overzichtelijke 42U-rackindeling op met drie 24-poorts patchpanelen en werkte de fysieke aansluitingen tussen de switches, uplinks en servers uit. Het ontwerp en de documentatie verzorgde ik met Cisco Packet Tracer, Word en Excel.
                 </p>
 
                 <p class="mb-6">
-                    <a href="portfolio.html" class="rounded-sm font-semibold text-[#00C8C8] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00C8C8]">Terug naar het portfolio</a>
+                    <a href="portfolio.html" class="rounded-sm font-semibold text-cyaan hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyaan">Terug naar het portfolio</a>
                 </p>
             </main>
 
-            <aside class="bg-gray-800/40 p-6 border border-gray-700 rounded-lg h-fit">
-                <h2 class="font-bold text-xl mb-4 text-[#FF4655] uppercase tracking-wider">Project Info</h2>
+            <aside class="bg-gray-800/40 p-6 border border-gray-700 rounded-lg self-start">
+                <h2 class="font-bold text-xl mb-4 text-rood uppercase tracking-wider">Project Info</h2>
 
                 <div class="mb-4">
                     <p class="text-sm text-gray-400">Datum</p>
@@ -162,33 +163,29 @@
                     <p class="text-sm text-gray-400 mb-2">Gebruikte tools &amp; technieken</p>
                     <ul class="flex flex-col gap-2 text-gray-300">
                         <li class="flex items-center gap-2">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-[#00C8C8]" aria-hidden="true"><path d="M20 6 9 17l-5-5"/>
-                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-cyaan" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
                             Cisco packet tracer
                         </li>
                         <li class="flex items-center gap-2">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-[#00C8C8]" aria-hidden="true"><path d="M20 6 9 17l-5-5"/>
-                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-cyaan" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
                             Word
                         </li>
                         <li class="flex items-center gap-2">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-[#00C8C8]" aria-hidden="true"><path d="M20 6 9 17l-5-5"/>
-                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-cyaan" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
                             Excel
                         </li>
                     </ul>
                 </div>
 
-                <a href="portfolio.html" class="inline-flex w-full items-center justify-center gap-2 bg-[#00C8C8] hover:bg-teal-300 text-[#0A1428] font-bold py-3 px-4 text-center rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+                <a href="portfolio.html" class="inline-flex w-full items-center justify-center gap-2 bg-rood hover:bg-red-600 text-white font-bold py-3 px-4 text-center rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
                     Bezoek overzicht
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
-                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </a>
             </aside>
 
         </div>
 
-        <footer class="border-t border-[#00C8C8]/30 py-6 text-center text-sm text-gray-500">
+        <footer class="border-t border-cyaan/30 py-6 text-center text-sm text-gray-500">
             <p><small>&copy; <span data-jaar>2026</span> Jeffrey Kissi | jeffrey.kissi@student.ap.be</small></p>
         </footer>
 
